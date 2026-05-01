@@ -1,0 +1,169 @@
+{
+    "tienda": {
+        "es": "Luxury Watches",
+        "en": "Luxury Watches"
+    },
+    "colecciones": [
+        {
+            "id": "c1",
+            "nombre": {
+                "es": "Classic Heritage",
+                "en": "Classic Heritage"
+            },
+            "descripcion": {
+                "es": "Elegancia atemporal, cajas finas y acabados de coleccion.",
+                "en": "Timeless elegance, refined cases and collector-grade finishes."
+            }
+        },
+        {
+            "id": "c2",
+            "nombre": {
+                "es": "Sport Marine",
+                "en": "Sport Marine"
+            },
+            "descripcion": {
+                "es": "Resistencia extrema para agua, viaje y ritmo diario.",
+                "en": "Extreme endurance for water, travel and daily pace."
+            }
+        },
+        {
+            "id": "c3",
+            "nombre": {
+                "es": "Modern Atelier",
+                "en": "Modern Atelier"
+            },
+            "descripcion": {
+                "es": "Piezas contemporaneas con materiales livianos y presencia precisa.",
+                "en": "Contemporary pieces with light materials and precise presence."
+            }
+        }
+    ],
+    "productos": [
+        {
+            "id": 1,
+            "nombre": { "es": "Astron Dark", "en": "Astron Dark" },
+            "marca": "Seiko",
+            "precio": 2400,
+            "categoria": { "es": "Lujo", "en": "Luxury" },
+            "movimiento": { "es": "Solar GPS", "en": "GPS solar" },
+            "material": { "es": "Titanio negro", "en": "Black titanium" },
+            "descripcion": {
+                "es": "Un reloj de viaje con ajuste satelital, perfil oscuro y peso contenido para uso prolongado.",
+                "en": "A travel watch with satellite adjustment, a dark profile and restrained weight for long wear."
+            },
+            "imagen": "/relojA.jpg",
+            "video": "/reloj1.mp4",
+            "destacado": true,
+            "color_tema": "#ff0050",
+            "stock": 5,
+            "caja": "42 mm",
+            "resistencia_agua": "100 m",
+            "correa": { "es": "Titanio integrado", "en": "Integrated titanium" }
+        },
+        {
+            "id": 2,
+            "nombre": { "es": "Oceanic Blue", "en": "Oceanic Blue" },
+            "marca": "Omega",
+            "precio": 5200,
+            "categoria": { "es": "Deportivo", "en": "Sport" },
+            "movimiento": { "es": "Automatico coaxial", "en": "Co-Axial automatic" },
+            "material": { "es": "Acero inoxidable", "en": "Stainless steel" },
+            "descripcion": {
+                "es": "Bisel ceramico, lectura limpia y construccion pensada para mar abierto sin perder elegancia urbana.",
+                "en": "Ceramic bezel, clean legibility and open-water construction with urban elegance intact."
+            },
+            "imagen": "/relojB.jpg",
+            "video": null,
+            "destacado": true,
+            "color_tema": "#00f2ea",
+            "stock": 3,
+            "caja": "41 mm",
+            "resistencia_agua": "300 m",
+            "correa": { "es": "Acero cepillado", "en": "Brushed steel" }
+        },
+        {
+            "id": 3,
+            "nombre": { "es": "Phantom Gold", "en": "Phantom Gold" },
+            "marca": "Rolex",
+            "precio": 12500,
+            "categoria": { "es": "Vintage", "en": "Vintage" },
+            "movimiento": { "es": "Mecanico automatico", "en": "Mechanical automatic" },
+            "material": { "es": "Oro 18k", "en": "18k gold" },
+            "descripcion": {
+                "es": "Una presencia clasica con esfera calida, indices aplicados y brillo medido para ocasiones formales.",
+                "en": "A classic presence with a warm dial, applied indexes and measured shine for formal moments."
+            },
+            "imagen": "/Homeimg.jpg",
+            "video": null,
+            "destacado": false,
+            "color_tema": "#ffffff",
+            "stock": 2,
+            "caja": "40 mm",
+            "resistencia_agua": "100 m",
+            "correa": { "es": "Oro 18k", "en": "18k gold" }
+        },
+        {
+            "id": 4,
+            "nombre": { "es": "Lunar Chrono", "en": "Lunar Chrono" },
+            "marca": "Bulova",
+            "precio": 850,
+            "categoria": { "es": "Espacial", "en": "Space" },
+            "movimiento": { "es": "Cuarzo de alta frecuencia", "en": "High-frequency quartz" },
+            "material": { "es": "Acero y cuero", "en": "Steel and leather" },
+            "descripcion": {
+                "es": "Cronografo inspirado en misiones lunares, con pulsadores firmes y una escala taquimetrica legible.",
+                "en": "A chronograph inspired by lunar missions, with firm pushers and a legible tachymeter scale."
+            },
+            "imagen": "/relojC.jpg",
+            "video": "/reloj2.mp4",
+            "destacado": false,
+            "color_tema": "#cccccc",
+            "stock": 10,
+            "caja": "45 mm",
+            "resistencia_agua": "50 m",
+            "correa": { "es": "Cuero negro", "en": "Black leather" }
+        },
+        {
+            "id": 5,
+            "nombre": { "es": "Eclipse Steel", "en": "Eclipse Steel" },
+            "marca": "Tag Heuer",
+            "precio": 3100,
+            "categoria": { "es": "Cronografo", "en": "Chronograph" },
+            "movimiento": { "es": "Automatico calibre 16", "en": "Calibre 16 automatic" },
+            "material": { "es": "Acero satinado", "en": "Satin steel" },
+            "descripcion": {
+                "es": "Una herramienta de medicion deportiva con subesferas equilibradas y presencia solida en muneca.",
+                "en": "A sport timing instrument with balanced subdials and a solid wrist presence."
+            },
+            "imagen": "/relojD.jpg",
+            "video": null,
+            "destacado": true,
+            "color_tema": "#D4AF37",
+            "stock": 4,
+            "caja": "43 mm",
+            "resistencia_agua": "200 m",
+            "correa": { "es": "Acero satinado", "en": "Satin steel" }
+        },
+        {
+            "id": 6,
+            "nombre": { "es": "Noir Reserve", "en": "Noir Reserve" },
+            "marca": "Longines",
+            "precio": 1800,
+            "categoria": { "es": "Dress", "en": "Dress" },
+            "movimiento": { "es": "Automatico con reserva 72h", "en": "Automatic with 72h reserve" },
+            "material": { "es": "Acero pulido", "en": "Polished steel" },
+            "descripcion": {
+                "es": "Esfera minimalista, caja delgada y una silueta pensada para traje, cena o reunion importante.",
+                "en": "Minimal dial, slim case and a silhouette built for a suit, dinner or an important meeting."
+            },
+            "imagen": "/relojE.jpg",
+            "video": "/reloj3.mp4",
+            "destacado": false,
+            "color_tema": "#8f7a42",
+            "stock": 6,
+            "caja": "39 mm",
+            "resistencia_agua": "30 m",
+            "correa": { "es": "Piel marron", "en": "Brown leather" }
+        }
+    ]
+}

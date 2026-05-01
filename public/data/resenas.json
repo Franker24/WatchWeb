@@ -1,0 +1,74 @@
+{
+    "resenas": [
+        {
+            "id": 1,
+            "nombre": "Alexander Von Bismarck",
+            "puesto": {
+                "es": "Coleccionista privado",
+                "en": "Private collector"
+            },
+            "comentario": {
+                "es": "La precision del modelo Astron Dark es simplemente inigualable. Se siente como llevar una obra de ingenieria alemana en la muneca.",
+                "en": "The precision of the Astron Dark is simply unmatched. It feels like wearing a piece of German engineering on the wrist."
+            },
+            "estrellas": 5,
+            "foto": "https://i.pravatar.cc/150?u=alex"
+        },
+        {
+            "id": 2,
+            "nombre": "Elena Rodriguez",
+            "puesto": {
+                "es": "Disenadora de interiores",
+                "en": "Interior designer"
+            },
+            "comentario": {
+                "es": "El diseno del Phantom Gold captura la luz de una manera que ninguna foto puede hacer justicia. Es el equilibrio perfecto entre joya y herramienta.",
+                "en": "The Phantom Gold catches light in a way no photo can do justice to. It is the perfect balance between jewel and instrument."
+            },
+            "estrellas": 5,
+            "foto": "https://i.pravatar.cc/150?u=elena"
+        },
+        {
+            "id": 3,
+            "nombre": "Julian Thorne",
+            "puesto": {
+                "es": "Capitan de yates",
+                "en": "Yacht captain"
+            },
+            "comentario": {
+                "es": "Llevo meses usando el Oceanic Blue en alta mar. La resistencia al agua y la legibilidad bajo el sol directo son excepcionales.",
+                "en": "I have worn the Oceanic Blue offshore for months. Water resistance and direct-sun legibility are exceptional."
+            },
+            "estrellas": 4,
+            "foto": "https://i.pravatar.cc/150?u=julian"
+        },
+        {
+            "id": 4,
+            "nombre": "Sophia Chen",
+            "puesto": {
+                "es": "Empresaria tech",
+                "en": "Tech entrepreneur"
+            },
+            "comentario": {
+                "es": "Buscaba algo minimalista pero con caracter. La atencion al detalle en el empaque y el servicio postventa de Luxury Watches es de primer nivel.",
+                "en": "I wanted something minimal but distinctive. The packaging detail and after-sale service from Luxury Watches are top tier."
+            },
+            "estrellas": 5,
+            "foto": "https://i.pravatar.cc/150?u=sophia"
+        },
+        {
+            "id": 5,
+            "nombre": "Marcus Vane",
+            "puesto": {
+                "es": "Critico de relojeria",
+                "en": "Watch critic"
+            },
+            "comentario": {
+                "es": "Una de las mejores curadurias de piezas vintage que he visto en una tienda online. El Phantom Gold llego en condiciones impecables.",
+                "en": "One of the best curations of vintage pieces I have seen online. The Phantom Gold arrived in immaculate condition."
+            },
+            "estrellas": 5,
+            "foto": "https://i.pravatar.cc/150?u=marcus"
+        }
+    ]
+}
